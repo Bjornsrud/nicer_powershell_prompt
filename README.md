@@ -35,11 +35,8 @@ notepad $PROFILE
 ```
 
 Paste the contents of `prompt.ps1`.  
-Then use **File → Save As** and ensure encoding is:
+Then use **File → Save As** and ensure encoding is UTF-8.
 
-```
-UTF-8
-```
 
 4. Reload:
 
