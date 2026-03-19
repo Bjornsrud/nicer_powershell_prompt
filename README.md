@@ -1,8 +1,18 @@
 # Nicer PowerShell Prompt
 
-A two-line PowerShell prompt that makes working in PowerShell a bit nicer when working with long paths.
+A two-line PowerShell prompt that makes working in PowerShell a bit nicer, especially with long paths.
 
-<img width="284" height="53" alt="Screenshot" src="https://github.com/user-attachments/assets/dbf29541-0788-41f5-8c7c-5ae7cb5bfa90" />
+
+### Alternative 1 - Git branch and path on the same line (`prompt.ps1`):
+
+<img width="284" height="53" alt="Standard version" src="https://github.com/user-attachments/assets/dbf29541-0788-41f5-8c7c-5ae7cb5bfa90" />
+
+
+### Alternative 2 - Git branch on the second line (`prompt_alt.ps1`):
+
+<img width="200" height="48" alt="Alternative version" src="https://github.com/user-attachments/assets/024d523b-2b78-4105-a0dd-a79f01670758" />
+
+---
 
 ## Setup
 
@@ -20,11 +30,11 @@ Test-Path $PROFILE
 notepad $PROFILE
 ```
 
-Append the contents of `prompt.ps1` to the file.  
+Append the contents of `prompt.ps1` (or `prompt_alt.ps1`) to the file.  
 Then use **File → Save As** and ensure encoding is:
 
 ```
-UTF-8
+UTF-8 with BOM
 ```
 
 3. If it does not exist:
@@ -34,9 +44,12 @@ New-Item -ItemType File -Path $PROFILE
 notepad $PROFILE
 ```
 
-Paste the contents of `prompt.ps1`.  
-Then use **File → Save As** and ensure encoding is UTF-8.
+Paste the contents of `prompt.ps1` (or `prompt_alt.ps1`).  
+Then use **File → Save As** and ensure encoding is:
 
+```
+UTF-8 with BOM
+```
 
 4. Reload:
 
@@ -61,10 +74,10 @@ notepad $PROFILE
 Then use **File → Save As** and verify encoding:
 
 ```
-UTF-8
+UTF-8 with BOM
 ```
 
-(Modern Notepad saves as UTF-8 with BOM by default.)
+(Modern Notepad saves as UTF-8 by default.)
 
 ---
 
