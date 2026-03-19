@@ -3,12 +3,12 @@
 A two-line PowerShell prompt that makes working in PowerShell a bit nicer, especially with long paths.
 
 
-### Alternative 1 - Git branch and path on the same line (`prompt.ps1`):
+### Alternative 1 - `prompt.ps1`:
 
 <img width="284" height="53" alt="Standard version" src="https://github.com/user-attachments/assets/dbf29541-0788-41f5-8c7c-5ae7cb5bfa90" />
 
 
-### Alternative 2 - Git branch on the second line (`prompt_alt.ps1`):
+### Alternative 2 - `prompt_alt.ps1`:
 
 <img width="200" height="48" alt="Alternative version" src="https://github.com/user-attachments/assets/024d523b-2b78-4105-a0dd-a79f01670758" />
 
