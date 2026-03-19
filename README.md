@@ -1,6 +1,6 @@
-# Fancy-ish PowerShell Prompt
+# Nicer PowerShell Prompt
 
-A minimal, two-line PowerShell prompt that makes working in PowerShell a bit nicer.  
+A two-line PowerShell prompt that makes working in PowerShell a bit nicer when working with long paths.
 
 <img width="284" height="53" alt="Screenshot" src="https://github.com/user-attachments/assets/dbf29541-0788-41f5-8c7c-5ae7cb5bfa90" />
 
