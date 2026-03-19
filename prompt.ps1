@@ -1,4 +1,4 @@
-# Fancy-ish PowerShell prompt by Bjornsrud
+# Nicer PowerShell prompt by Bjornsrud
 
 function prompt {
     $path = (Get-Location).Path
