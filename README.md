@@ -57,6 +57,23 @@ UTF-8 with BOM
 ```powershell
 . $PROFILE
 ```
+5. 
+If you get the following error when trying to run the script...:
+```
+. : File C:\Users\CKB78\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1 cannot be loaded because running s
+cripts is disabled on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink
+/?LinkID=135170.
+At line:1 char:3
++ . 'C:\Users\CKB78\Documents\WindowsPowerShell\Microsoft.PowerShell_pr ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PS
+```
+
+... you need to enable the loading of scripts for current user with this command:
+
+```
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
 
 ---
 
